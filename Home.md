@@ -1,0 +1,1 @@
+[Ссылка на Документацию](https://danarmor.github.io/micro-Pascal/annotated.html)
